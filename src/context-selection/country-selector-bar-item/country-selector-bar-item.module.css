@@ -1,0 +1,11 @@
+.noticeBox {
+    margin: var(--spacers-dp16);
+    inline-size: 400px;
+}
+
+.loading {
+    display: flex;
+    justify-content: center;
+    inline-size: 450px;
+    padding-block: var(--spacers-dp16);
+}
