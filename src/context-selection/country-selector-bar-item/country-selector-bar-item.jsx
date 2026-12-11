@@ -135,7 +135,7 @@ export default function CountrySelectorBarItem() {
                 value={selectorBarItemValue}
                 open={open}
                 setOpen={setOpen}
-                noValueMessage={i18n.t('Choose a organisation unit')}
+                noValueMessage={i18n.t('Choose a country')}
                 onClearSelectionClick={() => setOrgUnitId(undefined)}
             >
                 <CountrySelectorContent
