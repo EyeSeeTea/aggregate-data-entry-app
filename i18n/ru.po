@@ -278,6 +278,9 @@ msgstr ""
 msgid "Organisation unit"
 msgstr "Организационная единица"
 
+msgid "Choose a country"
+msgstr "Выберите страну"
+
 msgid "Choose a organisation unit"
 msgstr ""
 

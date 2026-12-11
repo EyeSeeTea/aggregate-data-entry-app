@@ -313,6 +313,9 @@ msgstr "L'ensemble de données n'est pas attribué à cette unité d'organisatio
 msgid "Organisation unit"
 msgstr "Unité d'organisation"
 
+msgid "Choose a country"
+msgstr "Choisissez un pays"
+
 msgid "Choose a organisation unit"
 msgstr "Choisir une unité d'organisation"
 
