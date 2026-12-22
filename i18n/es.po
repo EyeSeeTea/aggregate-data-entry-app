@@ -309,6 +309,18 @@ msgstr "Unidad organizativa"
 msgid "Choose a country"
 msgstr "Elige un país"
 
+msgid "Could not load the countries"
+msgstr "No se pudieron cargar los países"
+
+msgid "No countries available"
+msgstr "No hay países disponibles"
+
+msgid "You do not have access to a country that this data set is assigned to."
+msgstr "No tienes acceso a ningún país al que esté asignado este set de datos."
+
+msgid "Search for a country"
+msgstr "Buscar un país"
+
 msgid "Choose a organisation unit"
 msgstr "Seleccione una unidad organizativa"
 
