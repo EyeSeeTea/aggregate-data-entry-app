@@ -8,11 +8,9 @@ import {
     useConnectionStatus,
     useDataValueSet,
     useDataValueSetQueryKey,
-    useLockedContext,
     validationResultsSidebarId,
     useValidationStore,
 } from '../shared/index.js'
-import CompleteButton from './complete-button.jsx'
 import CompletionSummary from './completion-summary.jsx'
 import ErrorSummary from './error-summary.jsx'
 import FormExpiryInfo from './form-expiry-info.jsx'
@@ -43,7 +41,6 @@ ValidationButtonTooltip.propTypes = {
 export default function MainToolBar() {
     const rightHandPanel = useRightHandPanelContext()
     const queryKey = useDataValueSetQueryKey()
-    const { locked } = useLockedContext()
     const activeMutations = useIsMutating({
         mutationKey: queryKey,
     })
@@ -82,9 +79,6 @@ export default function MainToolBar() {
                     {i18n.t('Run validation')}
                 </Button>
             </ValidationButtonTooltip>
-            <div className={styles.toolbarItem}>
-                <CompleteButton disabled={locked} />
-            </div>
             <ErrorSummary />
             <FormExpiryInfo />
             {data?.completeStatus?.lastUpdatedBy && (
