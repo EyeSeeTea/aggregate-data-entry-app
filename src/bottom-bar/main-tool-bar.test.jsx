@@ -38,4 +38,15 @@ describe('<MainToolBar />', () => {
         expect(queryByText('Mark complete')).not.toBeInTheDocument()
         expect(queryByText('Mark incomplete')).not.toBeInTheDocument()
     })
+
+    it('does not show who last completed the form', () => {
+        const { getByText, queryByText } = renderWithCompleteStatus({
+            complete: true,
+            lastUpdated: '2026-12-01T10:00:00.000',
+            lastUpdatedBy: 'admin',
+        })
+
+        expect(getByText('Run validation')).toBeInTheDocument()
+        expect(queryByText(/completed/i)).not.toBeInTheDocument()
+    })
 })

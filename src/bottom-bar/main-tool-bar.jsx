@@ -6,12 +6,10 @@ import React from 'react'
 import useRightHandPanelContext from '../right-hand-panel/use-right-hand-panel-context.js'
 import {
     useConnectionStatus,
-    useDataValueSet,
     useDataValueSetQueryKey,
     validationResultsSidebarId,
     useValidationStore,
 } from '../shared/index.js'
-import CompletionSummary from './completion-summary.jsx'
 import ErrorSummary from './error-summary.jsx'
 import FormExpiryInfo from './form-expiry-info.jsx'
 import styles from './main-tool-bar.module.css'
@@ -46,7 +44,6 @@ export default function MainToolBar() {
     })
     const { offline } = useConnectionStatus()
     const validateDisabled = offline || activeMutations > 0
-    const { data } = useDataValueSet()
 
     const setValidationToRefresh = useValidationStore(
         (store) => store.setValidationToRefresh
@@ -81,13 +78,6 @@ export default function MainToolBar() {
             </ValidationButtonTooltip>
             <ErrorSummary />
             <FormExpiryInfo />
-            {data?.completeStatus?.lastUpdatedBy && (
-                <CompletionSummary
-                    complete={!!data.completeStatus.complete}
-                    lastUpdated={data.completeStatus.lastUpdated}
-                    lastUpdatedBy={data.completeStatus.lastUpdatedBy}
-                />
-            )}
         </div>
     )
 }

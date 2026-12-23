@@ -281,6 +281,18 @@ msgstr "Организационная единица"
 msgid "Choose a country"
 msgstr "Выберите страну"
 
+msgid "Could not load the countries"
+msgstr "Не удалось загрузить страны"
+
+msgid "No countries available"
+msgstr "Нет доступных стран"
+
+msgid "You do not have access to a country that this data set is assigned to."
+msgstr "У вас нет доступа ни к одной стране, которой назначен этот набор данных."
+
+msgid "Search for a country"
+msgstr "Поиск страны"
+
 msgid "Choose a organisation unit"
 msgstr ""
 

@@ -1,11 +1,9 @@
 /** @type {import('@dhis2/cli-app-scripts').D2Config} */
 const config = {
-    id: '4a5b87dc-015c-47db-ae77-f2f42e3bbb5a',
-    name: 'aggregate-data-entry',
+    name: 'data-entry-simplified',
     type: 'app',
-    title: 'Data Entry',
+    title: 'Data Entry Simplified',
     minDHIS2Version: '2.39',
-    coreApp: true,
     pwa: {
         enabled: true,
         caching: {
