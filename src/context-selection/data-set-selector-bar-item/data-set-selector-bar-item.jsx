@@ -18,7 +18,7 @@ import {
 } from '../../shared/index.js'
 import styles from './data-set-selector-bar-item.module.css'
 
-const FiltrableMenuItems = ({
+export const FiltrableMenuItems = ({
     dataTest,
     options,
     onChange,

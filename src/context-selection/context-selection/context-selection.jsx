@@ -7,8 +7,8 @@ import {
     useManageInterParamDependencies,
 } from '../../shared/index.js'
 import { AttributeOptionComboSelectorBarItem } from '../attribute-option-combo-selector-bar-item/index.js'
+import { CountrySelectorBarItem } from '../country-selector-bar-item/index.js'
 import { DataSetSelectorBarItem } from '../data-set-selector-bar-item/index.js'
-import { OrgUnitSetSelectorBarItem } from '../org-unit-selector-bar-item/index.js'
 import { PeriodSelectorBarItem } from '../period-selector-bar-item/index.js'
 import { SectionFilterSelectorBarItem } from '../section-filter-selector-bar-item/index.js'
 import styles from './context-selection.module.css'
@@ -37,7 +37,7 @@ export default function ContextSelector({ setSelectionHasNoFormMessage }) {
                 additionalContent={<RightHandSideContent />}
             >
                 <DataSetSelectorBarItem />
-                <OrgUnitSetSelectorBarItem />
+                <CountrySelectorBarItem />
                 <PeriodSelectorBarItem />
                 <AttributeOptionComboSelectorBarItem
                     setSelectionHasNoFormMessage={setSelectionHasNoFormMessage}

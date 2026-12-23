@@ -306,6 +306,9 @@ msgstr "El set de datos no está asignado a esta unidad organizativa"
 msgid "Organisation unit"
 msgstr "Unidad organizativa"
 
+msgid "Choose a country"
+msgstr "Elige un país"
+
 msgid "Choose a organisation unit"
 msgstr "Seleccione una unidad organizativa"
 
